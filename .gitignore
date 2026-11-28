@@ -1,0 +1,16 @@
+# 字体一律不入库：体积大，且都能重新下载或由 tools/ 生成（见 BUILD.md）
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# 演示页不发布
+index.html
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 本地环境
+.alkaid0/
+.DS_Store
