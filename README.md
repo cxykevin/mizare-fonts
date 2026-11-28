@@ -7,6 +7,15 @@
 - 汉字：Noto Serif SC，字重响应整体上移 100（见 `BUILD.md`）
 - 产物：`MizareSerif[wght].ttf` —— 31,350 字形 / 22 张表 / 38.8 MiB
 
+## 下载
+
+预编译版本在 Release 里，文件名 `mizare-serif.ttf`（38.8 MiB）：
+
+**[⬇ mizare-serif.ttf](https://github.com/cxykevin/mizare-fonts/releases/latest/download/mizare-serif.ttf)**
+
+- v1.0.0 · `wght` 200–900 · 默认 400
+- SHA-256：`f235be64aa41aed80b869441dc48d21b0e858fd46544311ffd303980cf92b10a`
+
 ## 为什么需要它
 
 把中文塞进西文排版时，通常要同时挂两个族，于是有三个问题：
